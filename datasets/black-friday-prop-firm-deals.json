@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13520,
+    "prop_firm": "Atlas Funded",
+    "prop_firm_slug": "atlas-funded",
+    "title": "45% Off Evaluation Accounts This Black Friday",
+    "event": "Black Friday",
+    "offer_type": "coupon",
+    "scope": [
+      "Evaluations, With 2X Cashback"
+    ],
+    "discount_value": "45%",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "date_published": "2026-11-29",
+    "date_exp": "2026-11-29",
+    "post_url": "https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-45-off-evaluations/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/atlas-funded/",
+    "last_verified": "2026-11-29",
+    "activation_link": "https://propfirmdiscount.com/go/atlasfunded"
+  },
+  {
     "deal_id": 13515,
     "prop_firm": "WeMasterTrade",
     "prop_firm_slug": "wemastertrade",
@@ -73,7 +93,7 @@
     "standing_code": "PFDDEAL",
     "standing_discount": "25%",
     "date_published": "2026-11-27",
-    "date_exp": "2026-11-29 13:00",
+    "date_exp": "2026-11-29 13:00 (ended)",
     "post_url": "https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-65-off-instant-50-off-one-step/",
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/finotive-futures/",
     "last_verified": "2026-11-27",
