@@ -71,7 +71,7 @@
     ],
     "discount_value": "70%",
     "standing_code": "PFD",
-    "standing_discount": "65%",
+    "standing_discount": "50%",
     "date_published": "2026-11-27",
     "date_exp": "2026-12-01 00:59 (ended)",
     "post_url": "https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-friday-70-off-ignite-bundles/",
@@ -451,7 +451,7 @@
     ],
     "discount_value": "55%",
     "standing_code": "CSV",
-    "standing_discount": "50%",
+    "standing_discount": "35%",
     "date_published": "2026-11-23",
     "date_exp": "2026-11-29 (ended)",
     "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-black-friday-55-off/",
@@ -491,7 +491,7 @@
     ],
     "discount_value": "70%",
     "standing_code": "PFD",
-    "standing_discount": "65%",
+    "standing_discount": "50%",
     "date_published": "2026-11-23",
     "date_exp": "2026-11-30 (ended)",
     "post_url": "https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-november-final-week/",
@@ -820,26 +820,6 @@
     "activation_link": "https://propfirmdiscount.com/go/instantfunding"
   },
   {
-    "deal_id": 13313,
-    "prop_firm": "PipFarm",
-    "prop_firm_slug": "pipfarm",
-    "title": "Buy One Get One Free + 25%",
-    "event": "Black Friday",
-    "offer_type": "coupon",
-    "scope": [
-      "Any Trading Account, Any Type And Any Size"
-    ],
-    "discount_value": "25%",
-    "standing_code": "PFDC",
-    "standing_discount": "30%",
-    "date_published": "2026-11-20",
-    "date_exp": "2026-12-01",
-    "post_url": "https://propfirmdiscount.com/deals/pipfarm/pipfarm-black-friday-buy-one-get-one-free-25-off/",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/pipfarm/",
-    "last_verified": "2026-11-20",
-    "activation_link": "https://propfirmdiscount.com/go/pipfarm"
-  },
-  {
     "deal_id": 13309,
     "prop_firm": "Funded Trading Plus",
     "prop_firm_slug": "funded-trading-plus",
@@ -940,6 +920,26 @@
     "activation_link": "https://propfirmdiscount.com/go/fxify"
   },
   {
+    "deal_id": 13568,
+    "prop_firm": "IQ Capital",
+    "prop_firm_slug": "iq-capital",
+    "title": "85% Off Flex Accounts in Black Week Extension (code PFD1)",
+    "event": "Black Friday",
+    "offer_type": "coupon",
+    "scope": [
+      "Flex Accounts (50K And 100K), All Challenges, Instant Funding Accounts"
+    ],
+    "discount_value": "85%",
+    "standing_code": "PFD1",
+    "standing_discount": "80%",
+    "date_published": "2026-11-16",
+    "date_exp": "2026-11-20 17:59 (ended)",
+    "post_url": "https://propfirmdiscount.com/deals/iq-capital/iq-capital-85-off-flex-black-week-extended/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/iq-capital/",
+    "last_verified": "2026-11-16",
+    "activation_link": "https://propfirmdiscount.com/go/iq-capital"
+  },
+  {
     "deal_id": 13251,
     "prop_firm": "Klein Funding",
     "prop_firm_slug": "klein-funding",
@@ -971,7 +971,7 @@
     ],
     "discount_value": "50%",
     "standing_code": "CSV",
-    "standing_discount": "50%",
+    "standing_discount": "35%",
     "date_published": "2026-11-16",
     "date_exp": "2026-11-23 (ended)",
     "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-early-black-friday-50-off/",
@@ -1100,6 +1100,26 @@
     "activation_link": "https://propfirmdiscount.com/go/thinkcapital"
   },
   {
+    "deal_id": 13567,
+    "prop_firm": "IQ Capital",
+    "prop_firm_slug": "iq-capital",
+    "title": "85% Off Flex, Challenges and Instant Funding (code PFD1)",
+    "event": "Black Friday",
+    "offer_type": "coupon",
+    "scope": [
+      "Flex Accounts, 50K, 100K, Challenges, Instant Funding Accounts"
+    ],
+    "discount_value": "85%",
+    "standing_code": "PFD1",
+    "standing_discount": "80%",
+    "date_published": "2026-11-09",
+    "date_exp": "2026-11-13 17:59 (ended)",
+    "post_url": "https://propfirmdiscount.com/deals/iq-capital/iq-capital-85-off-flex-challenges-black-week/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/iq-capital/",
+    "last_verified": "2026-11-09",
+    "activation_link": "https://propfirmdiscount.com/go/iq-capital"
+  },
+  {
     "deal_id": 13161,
     "prop_firm": "Dominion Funding",
     "prop_firm_slug": "dominion-funding",
@@ -1131,9 +1151,9 @@
     ],
     "discount_value": "65%",
     "standing_code": "PFD",
-    "standing_discount": "65%",
+    "standing_discount": "50%",
     "date_published": "2026-11-02",
-    "date_exp": "Limited time",
+    "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-november-65-percent-off/",
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/top-one-futures/",
     "last_verified": "2026-11-02",
@@ -1651,7 +1671,7 @@
     ],
     "discount_value": "50%",
     "standing_code": "CSV",
-    "standing_discount": "50%",
+    "standing_discount": "35%",
     "date_published": "2025-11-24",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-black-friday-50-off/",
@@ -1851,7 +1871,7 @@
     ],
     "discount_value": "57%",
     "standing_code": "PFD",
-    "standing_discount": "65%",
+    "standing_discount": "50%",
     "date_published": "2025-11-21",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/top-one-futures/top-one-futures-black-friday-57-5-off-bonus/",
@@ -1960,26 +1980,6 @@
     "activation_link": "https://propfirmdiscount.com/go/equityedge"
   },
   {
-    "deal_id": 9811,
-    "prop_firm": "PipFarm",
-    "prop_firm_slug": "pipfarm",
-    "title": "Black Friday Sale: $9 Accounts, BOGO & More",
-    "event": "Black Friday",
-    "offer_type": "deal",
-    "scope": [
-      "5K, 100K, And All Challenge Sizes."
-    ],
-    "discount_value": "50%",
-    "standing_code": "PFDC",
-    "standing_discount": "30%",
-    "date_published": "2025-11-18",
-    "date_exp": "Ended",
-    "post_url": "https://propfirmdiscount.com/deals/pipfarm/pipfarm-black-friday-sale-bogo-9-dollar-promo/",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/pipfarm/",
-    "last_verified": "2025-11-18",
-    "activation_link": "https://propfirmdiscount.com/go/pipfarm"
-  },
-  {
     "deal_id": 9808,
     "prop_firm": "Blue Guardian",
     "prop_firm_slug": "blue-guardian",
@@ -1998,86 +1998,6 @@
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/blue-guardian/",
     "last_verified": "2025-11-18",
     "activation_link": "https://propfirmdiscount.com/go/blueguardian"
-  },
-  {
-    "deal_id": 9804,
-    "prop_firm": "PipFarm",
-    "prop_firm_slug": "pipfarm",
-    "title": "Black Friday Code - 25% Off + 25% Bonus Balance",
-    "event": "Black Friday",
-    "offer_type": "coupon",
-    "scope": [
-      "All Challenges"
-    ],
-    "discount_value": "25%",
-    "standing_code": "PFDC",
-    "standing_discount": "30%",
-    "date_published": "2025-11-18",
-    "date_exp": "Ended",
-    "post_url": "https://propfirmdiscount.com/deals/pipfarm/pipfarm-black-friday-25-off-bonus-balance/",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/pipfarm/",
-    "last_verified": "2025-11-18",
-    "activation_link": "https://propfirmdiscount.com/go/pipfarm"
-  },
-  {
-    "deal_id": 9803,
-    "prop_firm": "PipFarm",
-    "prop_firm_slug": "pipfarm",
-    "title": "Black Friday Deal - 100K Challenge for $149",
-    "event": "Black Friday",
-    "offer_type": "coupon",
-    "scope": [
-      "100K Consistency Mode Accounts"
-    ],
-    "discount_value": "Only  $149",
-    "standing_code": "PFDC",
-    "standing_discount": "30%",
-    "date_published": "2025-11-18",
-    "date_exp": "Ended",
-    "post_url": "https://propfirmdiscount.com/deals/pipfarm/pipfarm-black-friday-100k-challenge-deal/",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/pipfarm/",
-    "last_verified": "2025-11-18",
-    "activation_link": "https://propfirmdiscount.com/go/pipfarm"
-  },
-  {
-    "deal_id": 9802,
-    "prop_firm": "PipFarm",
-    "prop_firm_slug": "pipfarm",
-    "title": "Black Friday BOGO Deal - Buy One Get One Free",
-    "event": "Black Friday",
-    "offer_type": "coupon",
-    "scope": [
-      "All Challenge Sizes"
-    ],
-    "discount_value": "Buy 1 Get 1",
-    "standing_code": "PFDC",
-    "standing_discount": "30%",
-    "date_published": "2025-11-18",
-    "date_exp": "Ended",
-    "post_url": "https://propfirmdiscount.com/deals/pipfarm/pipfarm-black-friday-bogo-deal/",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/pipfarm/",
-    "last_verified": "2025-11-18",
-    "activation_link": "https://propfirmdiscount.com/go/pipfarm"
-  },
-  {
-    "deal_id": 9801,
-    "prop_firm": "PipFarm",
-    "prop_firm_slug": "pipfarm",
-    "title": "Black Friday Flash Sale - $9 Evaluation Account",
-    "event": "Black Friday",
-    "offer_type": "coupon",
-    "scope": [
-      "5K Consistency Mode Accounts"
-    ],
-    "discount_value": "Only $9",
-    "standing_code": "PFDC",
-    "standing_discount": "30%",
-    "date_published": "2025-11-18",
-    "date_exp": "Ended",
-    "post_url": "https://propfirmdiscount.com/deals/pipfarm/pipfarm-black-friday-9-dollar-account/",
-    "firm_page_url": "https://propfirmdiscount.com/prop-firm/pipfarm/",
-    "last_verified": "2025-11-18",
-    "activation_link": "https://propfirmdiscount.com/go/pipfarm"
   },
   {
     "deal_id": 9794,
@@ -2271,7 +2191,7 @@
     ],
     "discount_value": "40%",
     "standing_code": "CSV",
-    "standing_discount": "50%",
+    "standing_discount": "35%",
     "date_published": "2025-11-15",
     "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-black-friday-40-off-90-split/",
