@@ -28,7 +28,7 @@ The latest recorded Black Friday-tagged promotion is Atlas Funded offering 45% O
 - Firms with a code in the 2026 season: 35
 - Newest deal: 2026-11-29
 - GitHub repository: [Black Friday Deals Repository](https://github.com/propfirmdiscounts/black-friday-prop-firm-deals)
-- All Black Friday-tagged deals on the main site: 295 (120 of them from firms with a verified code, listed below)
+- All Black Friday-tagged deals on the main site: 296 (120 of them from firms with a verified code, listed below)
 - Event page: [Black Friday Deals on PropFirmDiscount](https://propfirmdiscount.com/tag/black-friday/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Deal dataset: [Prop Firm Events API Record](https://propfirmdiscount.com/api/prop-firm-events/)
@@ -90,7 +90,7 @@ Total deals tracked: **120**
 | 2026-11-23 | Finotive Futures | Finotive Futures: 60% Off Instant, 40% Off One Step | 60% off | 2026-11-30 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/finotive-futures/finotive-futures-black-friday-60-off-instant/) |
 | 2026-11-23 | Funded Elite | Funded Elite: Up to 60% Off Plus $1 Flash Entry | 60% off | 2026-11-30 18:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/funded-elite/funded-elite-black-friday-up-to-60-off/) |
 | 2026-11-23 | For Traders | For Traders: 25% Off All Challenges | 25% off | 2026-11-30 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/fortraders/for-traders-25-off-all-challenges-black-friday/) |
-| 2026-11-23 | Finotive Funding | Finotive Funding: 65% Off Every Account | 65% off | 2026-12-04 17:59 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-black-friday/) |
+| 2026-11-23 | Finotive Funding | Finotive Funding: 65% Off Every Account | 65% off | 2026-12-04 17:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-black-friday/) |
 | 2026-11-23 | Instant Funding | Instant Funding: 45% Off on Pro and Lite | 45% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/instant-funding/instant-funding-45-off-pro-and-lite/) |
 | 2026-11-22 | Atlas Funded | Atlas Funded: 40% Off Challenges Plus Fee Back | 40% off | 2026-11-23 18:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-week-40-off-challenges/) |
 | 2026-11-22 | Funded Trading Plus | Funded Trading Plus: 35% Off $25K-$50K Accounts | 35% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-black-friday-35-off-25k-50k-2/) |
