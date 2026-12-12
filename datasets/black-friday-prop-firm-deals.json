@@ -233,7 +233,7 @@
     "standing_code": "WHCTXQHRIG",
     "standing_discount": "30%",
     "date_published": "2026-11-26",
-    "date_exp": "Limited time",
+    "date_exp": "Ended",
     "post_url": "https://propfirmdiscount.com/deals/forexive/forexive-black-friday-25-off-1-step-2-step-challenges/",
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/forexive/",
     "last_verified": "2026-11-26",
@@ -1058,6 +1058,26 @@
     "firm_page_url": "https://propfirmdiscount.com/prop-firm/qt-funded/",
     "last_verified": "2026-11-16",
     "activation_link": "https://propfirmdiscount.com/go/qtfunded"
+  },
+  {
+    "deal_id": 13809,
+    "prop_firm": "NYS Markets",
+    "prop_firm_slug": "nys-markets",
+    "title": "Black Friday Starts Early (code PFD)",
+    "event": "Black Friday",
+    "offer_type": "coupon",
+    "scope": [
+      "All Accounts"
+    ],
+    "discount_value": "70%",
+    "standing_code": "PFD",
+    "standing_discount": "65%",
+    "date_published": "2026-11-13",
+    "date_exp": "Ended",
+    "post_url": "https://propfirmdiscount.com/deals/nys-markets/nys-markets-black-friday-70-off-all-accounts/",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/nys-markets/",
+    "last_verified": "2026-11-13",
+    "activation_link": "https://propfirmdiscount.com/go/nys-markets"
   },
   {
     "deal_id": 13226,

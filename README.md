@@ -1,8 +1,8 @@
 # Black Friday Prop Firm Deals & Discount Codes (2026)
 
-Explore Black Friday prop firm deals and discount codes from 43 proprietary trading firms, with 120 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
+Explore Black Friday prop firm deals and discount codes from 44 proprietary trading firms, with 121 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
-As of December 2026, the biggest verified Black Friday discount codes in the 2026 season are 90% OFF with code PFD at Phidias Propfirm, 85% OFF with code PFD1 at IQ Capital, 70% OFF with code PFD at Earn2Trade, 70% OFF with code PFD at FundingTraders, and 70% OFF with code PFD at Top One Futures.
+As of December 2026, the biggest verified Black Friday discount codes in the 2026 season are 90% OFF with code PFD at Phidias Propfirm, 85% OFF with code PFD1 at IQ Capital, 70% OFF with code PFD at Earn2Trade, 70% OFF with code PFD at FundingTraders, and 70% OFF with code PFD at NYS Markets.
 
 ## Prop Firms with the Highest Black Friday Discounts 2026
 
@@ -11,24 +11,24 @@ As of December 2026, the biggest verified Black Friday discount codes in the 202
 | 1 | IQ Capital | PFD1 | 85% | 85% Off Flex Accounts in Black Week Extension (code PFD1) | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-85-off-flex-black-week-extended/) | 2026-11-20 17:59 (ended) | [IQ Capital Page](https://propfirmdiscount.com/prop-firm/iq-capital/) |
 | 2 | Phidias Propfirm | PFD | 90% | Up to 90% Off Every Account (code PFD) | [View Deal](https://propfirmdiscount.com/deals/phidias-propfirm/phidias-propfirm-black-friday-up-to-90-off-every-account/) | 2026-11-27 17:00 (ended) | [Phidias Propfirm Page](https://propfirmdiscount.com/prop-firm/phidias-propfirm/) |
 | 3 | Finotive Funding | PFDC | 65% | 65% Off Every Account | [View Deal](https://propfirmdiscount.com/deals/finotive-funding/finotive-funding-65-off-every-account-black-friday/) | 2026-12-04 17:59 (ended) | [Finotive Funding Page](https://propfirmdiscount.com/prop-firm/finotive-funding/) |
-| 4 | Atlas Funded | PFD | 50% | 45% Off Evaluation Accounts This Black Friday | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-45-off-evaluations/) | 2026-11-29 (ended) | [Atlas Funded Page](https://propfirmdiscount.com/prop-firm/atlas-funded/) |
-| 5 | Doji Funding | PFD | 60% | Up to 60% Off Every Challenge (code PFD) | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-funding-black-friday-up-to-60-off-every-challenge/) | 2026-11-29 23:59 (ended) | [Doji Funding Page](https://propfirmdiscount.com/prop-firm/doji-funding/) |
-| 6 | E8 Markets | PFDC | 50% | Black Friday Sale: 50% Off Perpetual Futures (code PFDC) | [View Deal](https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-50-off-perpetual-futures/) | 2026-12-02 (ended) | [E8 Markets Page](https://propfirmdiscount.com/prop-firm/e8-funding/) |
-| 7 | Earn2Trade | PFD | 70% | Black Week: Up to 70% Off Evaluations (code PFD) | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-black-week-up-to-70-off-evaluations/) | 2026-11-29 (ended) | [Earn2Trade Page](https://propfirmdiscount.com/prop-firm/earn2trade/) |
-| 8 | FundingTraders | PFD | 70% | Black Friday Up to 70% Off (code PFD) | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-black-friday-up-to-70-off/) | Ended | [FundingTraders Page](https://propfirmdiscount.com/prop-firm/fundingtraders/) |
-| 9 | Goat Funded Trader | CSV | 55% | 55% Off Selected Plans to Nov 29 (code CSV) | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-black-friday-55-off/) | 2026-11-29 (ended) | [Goat Funded Trader Page](https://propfirmdiscount.com/prop-firm/goat-funded-trader/) |
-| 10 | QT Funded | PFDDEAL | 50% | 60% Off Plus a Free Same-Size Account | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-black-friday-60-off-free-account/) | Ended | [QT Funded Page](https://propfirmdiscount.com/prop-firm/qt-funded/) |
+| 4 | NYS Markets | PFD | 70% | Black Friday Starts Early (code PFD) | [View Deal](https://propfirmdiscount.com/deals/nys-markets/nys-markets-black-friday-70-off-all-accounts/) | Ended | [NYS Markets Page](https://propfirmdiscount.com/prop-firm/nys-markets/) |
+| 5 | Atlas Funded | PFD | 50% | 45% Off Evaluation Accounts This Black Friday | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-45-off-evaluations/) | 2026-11-29 (ended) | [Atlas Funded Page](https://propfirmdiscount.com/prop-firm/atlas-funded/) |
+| 6 | Doji Funding | PFD | 60% | Up to 60% Off Every Challenge (code PFD) | [View Deal](https://propfirmdiscount.com/deals/doji-funding/doji-funding-black-friday-up-to-60-off-every-challenge/) | 2026-11-29 23:59 (ended) | [Doji Funding Page](https://propfirmdiscount.com/prop-firm/doji-funding/) |
+| 7 | E8 Markets | PFDC | 50% | Black Friday Sale: 50% Off Perpetual Futures (code PFDC) | [View Deal](https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-50-off-perpetual-futures/) | 2026-12-02 (ended) | [E8 Markets Page](https://propfirmdiscount.com/prop-firm/e8-funding/) |
+| 8 | Earn2Trade | PFD | 70% | Black Week: Up to 70% Off Evaluations (code PFD) | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-black-week-up-to-70-off-evaluations/) | 2026-11-29 (ended) | [Earn2Trade Page](https://propfirmdiscount.com/prop-firm/earn2trade/) |
+| 9 | FundingTraders | PFD | 70% | Black Friday Up to 70% Off (code PFD) | [View Deal](https://propfirmdiscount.com/deals/fundingtraders/fundingtraders-black-friday-up-to-70-off/) | Ended | [FundingTraders Page](https://propfirmdiscount.com/prop-firm/fundingtraders/) |
+| 10 | Goat Funded Trader | CSV | 55% | 55% Off Selected Plans to Nov 29 (code CSV) | [View Deal](https://propfirmdiscount.com/deals/goat-funded-trader/goat-funded-trader-black-friday-55-off/) | 2026-11-29 (ended) | [Goat Funded Trader Page](https://propfirmdiscount.com/prop-firm/goat-funded-trader/) |
 
 The latest recorded Black Friday-tagged promotion is Atlas Funded offering 45% Off Evaluation Accounts This Black Friday, published on November 29, 2026. The offer has since ended.
 
 - Event: Black Friday
-- Black Friday deals in this dataset: 120
-- Firms represented: 43
-- Deals published in 2026: 58
-- Firms with a code in the 2026 season: 35
+- Black Friday deals in this dataset: 121
+- Firms represented: 44
+- Deals published in 2026: 59
+- Firms with a code in the 2026 season: 36
 - Newest deal: 2026-11-29
 - GitHub repository: [Black Friday Deals Repository](https://github.com/propfirmdiscounts/black-friday-prop-firm-deals)
-- All Black Friday-tagged deals on the main site: 296 (120 of them from firms with a verified code, listed below)
+- All Black Friday-tagged deals on the main site: 297 (121 of them from firms with a verified code, listed below)
 - Event page: [Black Friday Deals on PropFirmDiscount](https://propfirmdiscount.com/tag/black-friday/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Deal dataset: [Prop Firm Events API Record](https://propfirmdiscount.com/api/prop-firm-events/)
@@ -43,7 +43,7 @@ This repository includes Black Friday-tagged deals from firms with a verified st
 
 **Do these firms have discount codes?**
 
-Yes. Every one of the 43 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 80% off with code PFD1 at IQ Capital. The code is separate from the Black Friday offer itself: the offer belongs to the campaign, the code works whatever the season.
+Yes. Every one of the 44 firms listed here carries a verified discount code that works any time, with no start date and no end date. The biggest is 80% off with code PFD1 at IQ Capital. The code is separate from the Black Friday offer itself: the offer belongs to the campaign, the code works whatever the season.
 
 **How much is off?**
 
@@ -53,9 +53,9 @@ The newest deal is 45% off. Standing discount codes among these firms run 80% of
 
 ## Black Friday Prop Firm Deal History
 
-Total deals tracked: **120**
+Total deals tracked: **121**
 
-### 2026 Black Friday Deals (58 deals)
+### 2026 Black Friday Deals (59 deals)
 
 | Deal Date | Firm | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|---|
@@ -70,7 +70,7 @@ Total deals tracked: **120**
 | 2026-11-26 | Crypto Fund Trader | Crypto Fund Trader: Black Friday: 30% Off Every Challenge | 30% off | 2026-11-29 23:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/crypto-fund-trader/crypto-fund-trader-black-friday-30-off-all-challenges/) |
 | 2026-11-26 | TX3 Funding | TX3 Funding: 35% Off Flex and Pro Challenges This Black Friday | 35% off | 2026-11-30 23:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-black-friday-35-off-flex-pro-challenges/) |
 | 2026-11-26 | TX3 Funding | TX3 Funding: 50% Off Instant and 1 Phase This Black Friday | 50% off | 2026-11-30 23:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/tx3-funding/tx3-funding-black-friday-50-off-instant-1-phase/) |
-| 2026-11-26 | Forexive | Forexive: Black Friday: 25% Off 1-Step & 2-Step | 25% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-black-friday-25-off-1-step-2-step-challenges/) |
+| 2026-11-26 | Forexive | Forexive: Black Friday: 25% Off 1-Step & 2-Step | 25% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/forexive/forexive-black-friday-25-off-1-step-2-step-challenges/) |
 | 2026-11-26 | E8 Markets | E8 Markets: Black Friday Sale: 50% Off Perpetual Futures (code PFDC) | 50% off | 2026-12-02 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/e8-funding/e8-markets-black-friday-50-off-perpetual-futures/) |
 | 2026-11-25 | Phoenix Trader Funding | Phoenix Trader Funding: 40% Off Daily and Spark Challenges (code PFD) | 40% off | 2026-12-12 17:59 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/phoenix-trader-funding/phoenix-trader-funding-40-off-daily-spark/) |
 | 2026-11-25 | Earn2Trade | Earn2Trade: Black Week: Up to 70% Off Evaluations (code PFD) | 70% off | 2026-11-29 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/earn2trade/earn2trade-black-week-up-to-70-off-evaluations/) |
@@ -112,6 +112,7 @@ Total deals tracked: **120**
 | 2026-11-16 | QT Funded | QT Funded: 60% Off Plus a Free Same-Size Account | 60% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-black-friday-60-off-free-account/) |
 | 2026-11-16 | Funding Your Trades | Funding Your Trades: 35% Off Plus BOGO Instantly | 35% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/funding-your-trades/funding-your-trades-black-friday-35-off-bogo/) |
 | 2026-11-16 | QT Funded | QT Funded: 75% Off All Plans for Black Friday | 75% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/qt-funded/qt-funded-black-friday-75-off-all-plans/) |
+| 2026-11-13 | NYS Markets | NYS Markets: Black Friday Starts Early (code PFD) | 70% off | Ended | Black Friday | [View Deal](https://propfirmdiscount.com/deals/nys-markets/nys-markets-black-friday-70-off-all-accounts/) |
 | 2026-11-12 | Bullwaves Prime | Bullwaves Prime: 65% Off Everything - Early Bird | 65% off | 2026-11-15 18:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/bullwaves/bullwaves-prime-65-off-everything-black-friday/) |
 | 2026-11-12 | ThinkCapital | ThinkCapital: 40% Off Everything - Black Friday (code PFD) | 40% off | 2026-11-29 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/thinkcapital/thinkcapital-40-off-everything-black-friday/) |
 | 2026-11-09 | IQ Capital | IQ Capital: 85% Off Flex, Challenges and Instant Funding (code PFD1) | 85% off | 2026-11-13 17:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/iq-capital/iq-capital-85-off-flex-challenges-black-week/) |

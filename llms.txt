@@ -3,7 +3,7 @@
 This dataset tracks every Black Friday deal published on PropFirmDiscount.com by a
 prop firm carrying a verified discount code.
 
-Deals tracked: 120 across 43 firms. Newest deal: 2026-11-29.
+Deals tracked: 121 across 44 firms. Newest deal: 2026-11-29.
 Every deal row carries that firm's discount code, which works any time.
 
 Event page: https://propfirmdiscount.com/tag/black-friday/
